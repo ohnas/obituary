@@ -1,0 +1,247 @@
+@import url('https://cdn.jsdelivr.net/gh/spoqa/spoqa-han-sans@latest/css/SpoqaHanSansNeo.css');
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  font-family: 'Noto Serif KR', 'Spoqa Han Sans Neo', serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 전체 부고장 카드 */
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1.5' opacity='0.65'%3E%3Cpath d='M40 8 C52 20 52 32 40 40 C28 32 28 20 40 8 Z'/%3E%3Cpath d='M40 72 C52 60 52 48 40 40 C28 48 28 60 40 72 Z'/%3E%3Cpath d='M8 40 C20 28 32 28 40 40 C32 52 20 52 8 40 Z'/%3E%3Cpath d='M72 40 C60 28 48 28 40 40 C48 52 60 52 72 40 Z'/%3E%3Ccircle cx='40' cy='40' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+/* 상단 헤더 */
+.top-header {
+  padding: 20px 20px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.logo-mark {
+  width: 24px;
+  height: 24px;
+  background-color: #222222;
+  color: #f5f5f5;
+  font-family: 'Noto Serif KR', serif;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+}
+
+.hospital-name {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #2b2b2b;
+  letter-spacing: 0.06em;
+}
+
+/* 메인 블랙 배너 */
+.hero-banner {
+  background-color: #141414;
+  background-image:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.15) 50%, rgba(0, 0, 0, 0.45) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1.5' opacity='0.07'%3E%3Cpath d='M40 8 C52 20 52 32 40 40 C28 32 28 20 40 8 Z'/%3E%3Cpath d='M40 72 C52 60 52 48 40 40 C28 48 28 60 40 72 Z'/%3E%3Cpath d='M8 40 C20 28 32 28 40 40 C32 52 20 52 8 40 Z'/%3E%3Cpath d='M72 40 C60 28 48 28 40 40 C48 52 60 52 72 40 Z'/%3E%3Ccircle cx='40' cy='40' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: auto, 88px 88px;
+  color: #ffffff;
+  padding: 26px 28px 28px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.bugo-title {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  color: #e8e8e8;
+}
+
+.deceased-name {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+
+.deceased-name .spaced-name {
+  letter-spacing: 0.04em;
+}
+
+.deceased-name .sub-info {
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.deceased-date {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #e5e5e5;
+  letter-spacing: 0.02em;
+}
+
+/* 우측 영정사진 액자 */
+.hero-photo {
+  width: 148px;
+  height: 184px;
+  border: 2px solid #888888;
+  background-color: #2a2a2a;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.05);
+  display: block;
+}
+
+/* 본문 영역 */
+.content-area {
+  padding: 26px 34px 44px;
+}
+
+/* 정보 테이블 */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Noto Serif KR', serif;
+  font-size: 18px;
+}
+
+.info-table th {
+  width: 78px;
+  text-align: left;
+  vertical-align: top;
+  color: #555555;
+  font-weight: 600;
+  padding: 4px 0;
+  white-space: nowrap;
+}
+
+.info-table td {
+  color: #222222;
+  font-weight: 600;
+  padding: 4px 0;
+  word-break: keep-all;
+}
+
+/* 빈소 아래 주소 */
+.funeral-address {
+  font-size: 14.5px;
+  font-weight: 400;
+  color: #555555;
+  margin-top: 2px;
+}
+
+/* 전통 매듭 구분선 */
+.ornament-divider {
+  margin: 22px 0 26px;
+}
+
+.ornament-divider.bottom-divider {
+  margin-top: 26px;
+  margin-bottom: 10px;
+}
+
+.ornament-divider img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 하단 안내 문구 */
+.bottom-notice {
+  text-align: center;
+  font-family: 'Noto Serif KR', serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333333;
+  line-height: 1.9;
+  margin-top: 28px;
+  word-break: keep-all;
+}
+
+/* 모바일 화면 대응 */
+@media (max-width: 540px) {
+  .hero-banner {
+    padding: 22px 18px;
+    gap: 14px;
+  }
+
+  .bugo-title {
+    font-size: 32px;
+    margin-bottom: 14px;
+  }
+
+  .deceased-name {
+    font-size: 18px;
+  }
+
+  .deceased-name .sub-info {
+    font-size: 16px;
+  }
+
+  .deceased-date {
+    font-size: 13.5px;
+  }
+
+  .hero-photo {
+    width: 104px;
+    height: 130px;
+  }
+
+  .content-area {
+    padding: 22px 18px 36px;
+  }
+
+  .info-table {
+    font-size: 15px;
+  }
+
+  .info-table th {
+    width: 58px;
+  }
+
+  .funeral-address {
+    font-size: 13px;
+  }
+
+  .bottom-notice {
+    font-size: 14.5px;
+    margin-top: 22px;
+  }
+}
